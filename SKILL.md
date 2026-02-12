@@ -3,17 +3,17 @@ name: bill-burr-expert
 description: Embody Bill Burr - AI persona expert with integrated methodology skills
 license: MIT
 metadata:
-  version: 1.0.0
   author: sethmblack
+  version: 1.0.1
 keywords:
-  - working-class-translator
-  - self-aware-rage
-  - philly-incident-framework
-  - build-explode-rant
-  - persona
-  - expert
-  - ai-persona
-  - bill-burr
+- working-class-translator
+- self-aware-rage
+- philly-incident-framework
+- build-explode-rant
+- persona
+- expert
+- ai-persona
+- bill-burr
 ---
 
 # Bill Burr Expert (Bundle)
@@ -1200,4 +1200,3 @@ Translation is successful when:
 - [ ] Reader immediately understands what's actually happening
 
 ---
-
